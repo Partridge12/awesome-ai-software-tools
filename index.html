@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light only">
+  <title>Awesome AI &amp; Business Software Tools — Curated Web Directory</title>
+  <meta name="description" content="Curated directories and comparisons for AI generators, MCP servers, and modern SaaS platforms.">
+  <link rel="canonical" href="https://partridge12.github.io/awesome-ai-software-tools/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Awesome AI &amp; Business Software Tools">
+  <meta property="og:description" content="Curated directories and comparisons for AI generators, MCP servers, and modern SaaS platforms.">
+  <meta property="og:url" content="https://partridge12.github.io/awesome-ai-software-tools/">
+  <style>
+    :root {
+      color-scheme: light only;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 0 40px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .lead {
+      margin: 0;
+      max-width: 720px;
+      font-size: 17px;
+      color: var(--muted);
+    }
+    .meta-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .meta-bar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .meta-bar a:hover { text-decoration: underline; }
+    main {
+      padding: 40px 0 56px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      border-color: var(--accent-border);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+    .domain {
+      font-size: 12px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+    .card h2 a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .card h2 a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .card p {
+      margin: 0 0 18px;
+      font-size: 14.5px;
+      color: var(--muted);
+      flex: 1;
+    }
+    .visit {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .visit:hover { text-decoration: underline; }
+    .related {
+      margin-top: 48px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+    .related h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      color: var(--text);
+    }
+    .related ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+    }
+    .related a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+    .related a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 24px 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="eyebrow">Open Resource Directory</span>
+      <h1>Awesome AI &amp; Business Software Tools</h1>
+      <p class="lead">Curated directories and comparisons for AI generators, MCP servers, and modern SaaS platforms.</p>
+      <div class="meta-bar">
+        <span>16 independent web resources</span>
+        <span>Updated 2026-12-21</span>
+        <a href="https://github.com/Partridge12/awesome-ai-software-tools" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="grid" aria-label="Resource Directory">
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">AI Tools</span>
+            <span class="domain">aidetectors.dev</span>
+          </div>
+          <h2><a href="https://aidetectors.dev/" rel="noopener">AI Detectors Directory (2027): 10 Tools Compared</a></h2>
+          <p>Compare 10 AI text detectors for 2027 on verified pricing, false-positive safeguards, LMS integrations, and API access.</p>
+          <a class="visit" href="https://aidetectors.dev/" rel="noopener">Visit aidetectors.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">AI Video</span>
+            <span class="domain">aivideogenerator.dev</span>
+          </div>
+          <h2><a href="https://aivideogenerator.dev/" rel="noopener">AI Video Generator (2027): Make Videos From Text or Photos</a></h2>
+          <p>How to use an AI video generator in 2027: turn text, a script or a photo of yourself into a narrated video.</p>
+          <a class="visit" href="https://aivideogenerator.dev/" rel="noopener">Visit aivideogenerator.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">AI Audio</span>
+            <span class="domain">aivoicegenerator.dev</span>
+          </div>
+          <h2><a href="https://aivoicegenerator.dev/" rel="noopener">AI Voice Generator Directory (2027): 12 Tools Compared</a></h2>
+          <p>Compare 12 AI voice generators and TTS APIs for 2027 on verified pricing, voice cloning, commercial rights, and latency.</p>
+          <a class="visit" href="https://aivoicegenerator.dev/" rel="noopener">Visit aivoicegenerator.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">AI Web</span>
+            <span class="domain">aiwebsitebuilder.co</span>
+          </div>
+          <h2><a href="https://aiwebsitebuilder.co/" rel="noopener">AI Website Builders 2027: Compare Tools</a></h2>
+          <p>Compare AI website builders for 2027. Pricing, features, and honest picks.</p>
+          <a class="visit" href="https://aiwebsitebuilder.co/" rel="noopener">Visit aiwebsitebuilder.co &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">AI Video</span>
+            <span class="domain">bestaivideogenerator.io</span>
+          </div>
+          <h2><a href="https://bestaivideogenerator.io/" rel="noopener">Best AI Video Generators (2027): 15 Top Tools Compared</a></h2>
+          <p>Best AI video generators compared on price, free plans, quality and clip length. Facts sourced and dated.</p>
+          <a class="visit" href="https://bestaivideogenerator.io/" rel="noopener">Visit bestaivideogenerator.io &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Developer &amp; MCP</span>
+            <span class="domain">bestmcpservers.ai</span>
+          </div>
+          <h2><a href="https://bestmcpservers.ai/" rel="noopener">Best MCP Servers: A Directory of the Top MCP Servers</a></h2>
+          <p>A directory of all the best MCP servers. Browse top MCP servers by category, stars and setup guides.</p>
+          <a class="visit" href="https://bestmcpservers.ai/" rel="noopener">Visit bestmcpservers.ai &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Marketing SaaS</span>
+            <span class="domain">emailmarketingsoftware.ai</span>
+          </div>
+          <h2><a href="https://emailmarketingsoftware.ai/" rel="noopener">Email Marketing Software: Compare the 31 Best Tools (2027)</a></h2>
+          <p>Email marketing software compared side by side: free plans, prices and send limits for 31 tools.</p>
+          <a class="visit" href="https://emailmarketingsoftware.ai/" rel="noopener">Visit emailmarketingsoftware.ai &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">People &amp; HR</span>
+            <span class="domain">hrsoftware.dev</span>
+          </div>
+          <h2><a href="https://hrsoftware.dev/" rel="noopener">HR Software 2027: Compare Platforms</a></h2>
+          <p>Compare HR software for 2027 with published pricing, PEO options, and a cost estimator.</p>
+          <a class="visit" href="https://hrsoftware.dev/" rel="noopener">Visit hrsoftware.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">AI Image</span>
+            <span class="domain">imagegenerator.dev</span>
+          </div>
+          <h2><a href="https://imagegenerator.dev/" rel="noopener">AI Image Generator Directory (2027): 12 Tools Compared</a></h2>
+          <p>Compare 12 AI image generators for 2027 on pricing, photorealism, typography, open weights, and commercial rights.</p>
+          <a class="visit" href="https://imagegenerator.dev/" rel="noopener">Visit imagegenerator.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Training &amp; LMS</span>
+            <span class="domain">learningmanagementsoftware.dev</span>
+          </div>
+          <h2><a href="https://learningmanagementsoftware.dev/" rel="noopener">Learning Management Software 2027: Compare Top LMS</a></h2>
+          <p>Compare 10 B2B LMS platforms for 2027 across pricing, SCORM/xAPI, compliance, and SSO—plus estimate annual seat costs.</p>
+          <a class="visit" href="https://learningmanagementsoftware.dev/" rel="noopener">Visit learningmanagementsoftware.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">People &amp; HR</span>
+            <span class="domain">payrollsoftware.dev</span>
+          </div>
+          <h2><a href="https://payrollsoftware.dev/" rel="noopener">Payroll Software 2027: Prices Compared</a></h2>
+          <p>Compare payroll software prices, tax filing, and fit for 2027. Pricing checked December 2026.</p>
+          <a class="visit" href="https://payrollsoftware.dev/" rel="noopener">Visit payrollsoftware.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Commerce &amp; POS</span>
+            <span class="domain">possystem.dev</span>
+          </div>
+          <h2><a href="https://possystem.dev/" rel="noopener">POS Systems 2027: Compare Retail &amp; Restaurant POS</a></h2>
+          <p>Compare 2027 POS systems (Square, Toast, Clover, Shopify, Lightspeed). Estimate monthly SaaS &amp; card processing fees.</p>
+          <a class="visit" href="https://possystem.dev/" rel="noopener">Visit possystem.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Work Management</span>
+            <span class="domain">projectmanagementsoftware.ai</span>
+          </div>
+          <h2><a href="https://projectmanagementsoftware.ai/" rel="noopener">Project Management Software: 29 Tools Compared (2027)</a></h2>
+          <p>Project management software compared side by side: pricing, free plans and features for 29 tools.</p>
+          <a class="visit" href="https://projectmanagementsoftware.ai/" rel="noopener">Visit projectmanagementsoftware.ai &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Security &amp; Compliance</span>
+            <span class="domain">soc2compliance.dev</span>
+          </div>
+          <h2><a href="https://soc2compliance.dev/" rel="noopener">SOC 2 Compliance Software 2027: Compare Top Tools</a></h2>
+          <p>Compare 2027 SOC 2 compliance platforms (Vanta, Drata, Secureframe, Sprinto, Thoropass). Estimate audit cost &amp; timeline.</p>
+          <a class="visit" href="https://soc2compliance.dev/" rel="noopener">Visit soc2compliance.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Marketing SaaS</span>
+            <span class="domain">socialmediascheduler.dev</span>
+          </div>
+          <h2><a href="https://socialmediascheduler.dev/" rel="noopener">Social Media Scheduler: The 25 Best Tools Compared (2027)</a></h2>
+          <p>Social media scheduler: compare 25 tools on price, platforms and features. Our pick: PostEverywhere.</p>
+          <a class="visit" href="https://socialmediascheduler.dev/" rel="noopener">Visit socialmediascheduler.dev &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Work Management</span>
+            <span class="domain">taskmanagement.io</span>
+          </div>
+          <h2><a href="https://taskmanagement.io/" rel="noopener">Task Management Software Directory (2027)</a></h2>
+          <p>Compare 12 leading task management tools for 2027 with verified December 2026 pricing, free plans, and workflow guides.</p>
+          <a class="visit" href="https://taskmanagement.io/" rel="noopener">Visit taskmanagement.io &rarr;</a>
+        </article>
+      </section>
+
+      <nav class="related" aria-label="Related Resource Hubs">
+        <h2>Related Resource Hubs</h2>
+        <ul>
+          <li><a href="https://partridge12.github.io/free-online-utility-tools/" rel="noopener">Free Online Utility Tools</a></li>
+          <li><a href="https://partridge12.github.io/finance-insurance-resource-hub/" rel="noopener">Finance &amp; Insurance Resource Hub</a></li>
+          <li><a href="https://partridge12.github.io/free-health-fitness-calculators/" rel="noopener">Free Health &amp; Fitness Calculators</a></li>
+          <li><a href="https://partridge12.github.io/local-travel-mobility-hub/" rel="noopener">Local Services, Travel &amp; Mobility Hub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Maintained in <a href="https://github.com/Partridge12/awesome-ai-software-tools" rel="noopener">Partridge12/awesome-ai-software-tools</a>. All links point directly to each tool or comparison guide.
+    </div>
+  </footer>
+</body>
+</html>
