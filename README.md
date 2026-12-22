@@ -6,6 +6,7 @@ Curated directories and comparisons for AI generators, MCP servers, and modern S
 
 ## Included Resources (16)
 
+- **[CRM for Agents](https://crmforagents.ai/)** — AI-native CRM built for AI agents with per-agent keys & permissions, human-in-the-loop approvals, activity log & undo, MCP server, and REST API.
 - **[AI Detectors Directory (2027): 10 Tools Compared](https://aidetectors.dev/)** (`AI Tools`) — Compare 10 AI text detectors for 2027 on verified pricing, false-positive safeguards, LMS integrations, and API access.
 - **[AI Video Generator (2027): Make Videos From Text or Photos](https://aivideogenerator.dev/)** (`AI Video`) — How to use an AI video generator in 2027: turn text, a script or a photo of yourself into a narrated video.
 - **[AI Voice Generator Directory (2027): 12 Tools Compared](https://aivoicegenerator.dev/)** (`AI Audio`) — Compare 12 AI voice generators and TTS APIs for 2027 on verified pricing, voice cloning, commercial rights, and latency.
