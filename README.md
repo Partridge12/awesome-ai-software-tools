@@ -12,6 +12,7 @@ Curated directories and comparisons for AI generators, MCP servers, and modern S
 - **[AIModels.sh — AI Models Directory, Pricing & Comparisons](https://aimodels.sh/)** — Comprehensive directory of text, coding, image, video, audio, and reasoning AI models with pricing per 1M tokens, context windows, release dates, and side-by-side comparisons.
 
 - **[BestAITools.sh — Curated Directory of the Best AI Tools](https://bestaitools.sh/)** — Curated directory of AI tools organized by use case, including video, marketing, coding, SEO, and writing, plus practical guides for choosing tools.
+- **[aisearch.sh — AI Search Engines & Web Search APIs for Agents Directory](https://aisearch.sh/)** — Curated directory of AI search engines, developer web-search and crawl APIs for LLM agents, and RAG search and retrieval engines, with pricing per 1,000 queries, free tiers, head-to-head comparisons, and guides.
 - **[AI Detectors Directory (2027): 10 Tools Compared](https://aidetectors.dev/)** (`AI Tools`) — Compare 10 AI text detectors for 2027 on verified pricing, false-positive safeguards, LMS integrations, and API access.
 - **[AI Video Generator (2027): Make Videos From Text or Photos](https://aivideogenerator.dev/)** (`AI Video`) — How to use an AI video generator in 2027: turn text, a script or a photo of yourself into a narrated video.
 - **[AI Voice Generator Directory (2027): 12 Tools Compared](https://aivoicegenerator.dev/)** (`AI Audio`) — Compare 12 AI voice generators and TTS APIs for 2027 on verified pricing, voice cloning, commercial rights, and latency.
