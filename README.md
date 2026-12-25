@@ -7,6 +7,7 @@ Curated directories and comparisons for AI generators, MCP servers, and modern S
 ## Included Resources (16)
 
 - **[CRM for Agents](https://crmforagents.ai/)** — AI-native CRM built for AI agents with per-agent keys & permissions, human-in-the-loop approvals, activity log & undo, MCP server, and REST API.
+- **[RankHound — SEO Automation Software](https://rankhound.ai/)** — SEO automation software built on your Google Search Console data: finds winnable keywords, writes articles in your voice, tracks weekly rankings and AI visibility, and publishes once you approve.
 - **[MCPServers.sh — A Curated Directory of the Best MCP Servers](https://mcpservers.sh/)** — A curated directory of the best Model Context Protocol (MCP) servers, organized by category, auth type, and client compatibility, with guides for picking the right server.
 
 - **[AIModels.sh — AI Models Directory, Pricing & Comparisons](https://aimodels.sh/)** — Comprehensive directory of text, coding, image, video, audio, and reasoning AI models with pricing per 1M tokens, context windows, release dates, and side-by-side comparisons.
